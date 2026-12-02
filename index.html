@@ -91,15 +91,76 @@
             <div class="project-footer"><span>Independently developed · Academic project</span><span class="project-arrow">01</span></div>
           </div>
           <div class="signme-gallery">
-            <div class="gallery-heading"><div><span class="project-type">PROJECT PREVIEW</span><h4>Explore SignMe across platforms</h4></div><p>Screenshots will be added here.</p></div>
-            <div class="screenshot-grid">
-              <div class="screenshot-placeholder"><span class="shot-icon">▣</span><strong>Desktop dashboard</strong><small>Windows application</small></div>
-              <div class="screenshot-placeholder"><span class="shot-icon">⌁</span><strong>Sign recognition</strong><small>Live letter detection</small></div>
-              <div class="screenshot-placeholder"><span class="shot-icon">◖</span><strong>Text-to-Speech</strong><small>Windows application</small></div>
-              <div class="screenshot-placeholder"><span class="shot-icon">▯</span><strong>Android interpreter</strong><small>Mobile application</small></div>
-              <div class="screenshot-placeholder"><span class="shot-icon">▤</span><strong>Learning module</strong><small>ASL learning experience</small></div>
-            </div>
-          </div>
+            <div class="gallery-intro"><span class="project-type">PROJECT SCREENSHOTS</span><h4>See SignMe in action</h4><p>Explore the Windows desktop and Android mobile versions.</p></div>
+            <div class="platform-gallery">
+              <div class="gallery-heading"><div><span class="project-type">SCREENSHOTS · WINDOWS DESKTOP</span><h4>Windows Desktop</h4></div><p>Click an image to enlarge it</p></div>
+              <div class="screenshot-grid">
+                <figure class="screenshot-item">
+                  <button class="screenshot-button" type="button" aria-label="Enlarge Dashboard screenshot">
+                    <img src="images/signme/windows/dashboard.png" alt="SignMe Windows Desktop — Dashboard" loading="lazy">
+                  </button>
+                  <figcaption>Dashboard</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                  <button class="screenshot-button" type="button" aria-label="Enlarge Login screenshot">
+                    <img src="images/signme/windows/login.png" alt="SignMe Windows Desktop — Login" loading="lazy">
+                  </button>
+                  <figcaption>Login</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                  <button class="screenshot-button" type="button" aria-label="Enlarge Sign Recognition screenshot">
+                    <img src="images/signme/windows/sign-recognition.png" alt="SignMe Windows Desktop — Sign Recognition" loading="lazy">
+                  </button>
+                  <figcaption>Sign Recognition</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                  <button class="screenshot-button" type="button" aria-label="Enlarge Text-to-Speech screenshot">
+                    <img src="images/signme/windows/text-to-speech.png" alt="SignMe Windows Desktop — Text-to-Speech" loading="lazy">
+                  </button>
+                  <figcaption>Text-to-Speech</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                  <button class="screenshot-button" type="button" aria-label="Enlarge Learning Module screenshot">
+                    <img src="images/signme/windows/learning-module.png" alt="SignMe Windows Desktop — Learning Module" loading="lazy">
+                  </button>
+                  <figcaption>Learning Module</figcaption>
+                </figure>
+              </div>
+            </div>            <div class="platform-gallery">
+              <div class="gallery-heading"><div><span class="project-type">SCREENSHOTS · ANDROID MOBILE</span><h4>Android Mobile</h4></div><p>Click an image to enlarge it</p></div>
+              <div class="screenshot-grid">
+                <figure class="screenshot-item">
+                  <button class="screenshot-button" type="button" aria-label="Enlarge Dashboard screenshot">
+                    <img src="images/signme/android/dashboard.png" alt="SignMe Android Mobile — Dashboard" loading="lazy">
+                  </button>
+                  <figcaption>Dashboard</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                  <button class="screenshot-button" type="button" aria-label="Enlarge Login screenshot">
+                    <img src="images/signme/android/login.png" alt="SignMe Android Mobile — Login" loading="lazy">
+                  </button>
+                  <figcaption>Login</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                  <button class="screenshot-button" type="button" aria-label="Enlarge Sign Recognition screenshot">
+                    <img src="images/signme/android/sign-recognition.png" alt="SignMe Android Mobile — Sign Recognition" loading="lazy">
+                  </button>
+                  <figcaption>Sign Recognition</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                  <button class="screenshot-button" type="button" aria-label="Enlarge Text-to-Speech screenshot">
+                    <img src="images/signme/android/text-to-speech.png" alt="SignMe Android Mobile — Text-to-Speech" loading="lazy">
+                  </button>
+                  <figcaption>Text-to-Speech</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                  <button class="screenshot-button" type="button" aria-label="Enlarge Learning Module screenshot">
+                    <img src="images/signme/android/learning-module.png" alt="SignMe Android Mobile — Learning Module" loading="lazy">
+                  </button>
+                  <figcaption>Learning Module</figcaption>
+                </figure>
+              </div>
+            </div>          </div>
         </article>
 
         <article class="project-card">
@@ -145,6 +206,11 @@
     </section>
   </main>
   <footer class="footer section-wrap"><a class="brand footer-brand" href="#home"><span class="brand-mark">D<span>.</span></span><span class="brand-name">DENIDU<span>NIMSARA</span></span></a><span>Designed & built with curiosity.</span><span>© <span id="year"></span> Denidu Nimsara</span></footer>
+  <div class="image-lightbox" id="imageLightbox" aria-hidden="true" role="dialog" aria-label="Screenshot preview">
+    <button class="lightbox-close" type="button" aria-label="Close screenshot preview">&times;</button>
+    <img src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
   <script src="script.js"></script>
 </body>
 </html>
