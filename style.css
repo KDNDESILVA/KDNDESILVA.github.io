@@ -43,6 +43,12 @@ body{padding-top:82px}
 /* Featured SignMe project and future screenshot slots */
 .signme-feature{border-color:rgba(167,139,250,.32);background:linear-gradient(145deg,rgba(124,58,237,.07),#101019 42%)}
 .signme-feature .project-visual{min-height:360px}
+.signme-logo {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 15px rgba(167, 110, 255, 0.5));
+}
 .project-highlights{margin:17px 0 0 18px;color:var(--muted);font-size:12px;line-height:1.9}
 .project-highlights li{padding-left:3px;margin:3px 0}
 .signme-gallery{grid-column:1/-1;padding:25px 30px 30px;border-top:1px solid var(--line);background:rgba(5,5,12,.18)}
