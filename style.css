@@ -43,12 +43,6 @@ body{padding-top:82px}
 /* Featured SignMe project and future screenshot slots */
 .signme-feature{border-color:rgba(167,139,250,.32);background:linear-gradient(145deg,rgba(124,58,237,.07),#101019 42%)}
 .signme-feature .project-visual{min-height:360px}
-.signme-logo {
-    width: 90px;
-    height: 90px;
-    object-fit: contain;
-    filter: drop-shadow(0 0 15px rgba(167, 110, 255, 0.5));
-}
 .project-highlights{margin:17px 0 0 18px;color:var(--muted);font-size:12px;line-height:1.9}
 .project-highlights li{padding-left:3px;margin:3px 0}
 .signme-gallery{grid-column:1/-1;padding:25px 30px 30px;border-top:1px solid var(--line);background:rgba(5,5,12,.18)}
@@ -86,3 +80,13 @@ body{padding-top:82px}
 .lightbox-close{position:absolute;top:14px;right:24px;border:0;background:transparent;color:white;font-size:38px;cursor:pointer}
 @media(max-width:900px){.screenshot-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.screenshot-button{height:175px}}
 @media(max-width:700px){.signme-gallery{padding:22px 20px}.gallery-heading{align-items:flex-start;flex-direction:column;gap:5px}.screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.screenshot-button{height:160px}.image-lightbox{padding:55px 12px 20px}}
+
+/* Project screenshot galleries */
+.project-gallery{padding:22px 24px 26px;border-top:1px solid var(--line);background:rgba(5,5,12,.18)}
+.project-gallery .gallery-heading{margin-bottom:16px}
+.project-gallery .gallery-heading h4{font:600 17px var(--display);margin-top:5px}
+.project-gallery .screenshot-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.project-gallery .screenshot-button{height:155px}
+.signme-logo{position:relative;z-index:2;width:130px;height:130px;object-fit:contain;filter:drop-shadow(0 0 18px rgba(167,139,250,.58))}
+@media(max-width:900px){.project-gallery .screenshot-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.project-gallery{padding:22px 20px}.project-gallery .screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-gallery .screenshot-button{height:150px}.signme-logo{width:105px;height:105px}}
