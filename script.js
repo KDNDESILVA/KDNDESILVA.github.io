@@ -26,16 +26,16 @@ if ('IntersectionObserver' in window) {
   revealTargets.forEach(el => el.classList.add('visible'));
 }
 
-// Project screenshot lightbox carousel: click to open, use arrows or swipe to browse images.
+// Project screenshot lightbox: navigation stays inside the project gallery that was opened.
 const lightbox = document.getElementById('imageLightbox');
 const lightboxImage = lightbox?.querySelector('img');
 const lightboxCaption = lightbox?.querySelector('.lightbox-caption');
-const screenshotButtons = [...document.querySelectorAll('.screenshot-button')];
+let activeGalleryButtons = [];
 let activeScreenshot = -1;
 const showScreenshot = (index) => {
-  if (!lightbox || !lightboxImage || !screenshotButtons.length) return;
-  activeScreenshot = (index + screenshotButtons.length) % screenshotButtons.length;
-  const button = screenshotButtons[activeScreenshot];
+  if (!lightbox || !lightboxImage || !activeGalleryButtons.length) return;
+  activeScreenshot = (index + activeGalleryButtons.length) % activeGalleryButtons.length;
+  const button = activeGalleryButtons[activeScreenshot];
   const image = button.querySelector('img');
   if (!image) return;
   lightboxImage.src = image.src;
@@ -50,8 +50,14 @@ const closeLightbox = () => {
   lightbox.setAttribute('aria-hidden', 'true');
   if (lightboxImage) lightboxImage.src = '';
   activeScreenshot = -1;
+  activeGalleryButtons = [];
 };
-screenshotButtons.forEach((button, index) => button.addEventListener('click', () => showScreenshot(index)));
+document.querySelectorAll('.screenshot-button').forEach(button => button.addEventListener('click', () => {
+  // Each project is one article; only its own screenshots are included in this carousel.
+  const project = button.closest('.project-card, article');
+  activeGalleryButtons = [...(project || document).querySelectorAll('.screenshot-button')];
+  showScreenshot(activeGalleryButtons.indexOf(button));
+}));
 lightbox?.querySelector('.lightbox-close')?.addEventListener('click', closeLightbox);
 lightbox?.querySelector('.lightbox-prev')?.addEventListener('click', () => showScreenshot(activeScreenshot - 1));
 lightbox?.querySelector('.lightbox-next')?.addEventListener('click', () => showScreenshot(activeScreenshot + 1));
